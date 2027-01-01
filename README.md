@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Krish%20Patel&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=AI%20%26%20Backend%20Developer%20%7C%20Python%20%7C%20FastAPI%20%7C%20LLM%20Apps&descSize=18&descColor=8b949e&descAlignY=60&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Krish%20Patel&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=AI%20and%20Backend%20Developer%20%7C%20Python%20%7C%20FastAPI%20%7C%20LLM%20Apps&descSize=18&descColor=8b949e&descAlignY=60&animation=fadeIn" />
 
 </div>
 
@@ -20,7 +20,7 @@
 
 💼 &nbsp;**Software Engineering & AI Intern** @ [Century Mudra Tech](https://www.centurymudra.com) — working on a Python, SQL and React web platform for a client (since Nov 2026)
 
-🔭 &nbsp;Built an **AI-Powered Personalized Learning & Doubt-Solving System** — a Random Forest model classifies student mastery and a Gemini 2.5 tutor personalises its answers
+🔭 &nbsp;Built an **AI-Powered Personalized Learning & Doubt-Solving System** — a Random Forest model classifies student mastery and a Google Gemini tutor personalises its answers
 
 🧪 &nbsp;Contributing to **[Sandrail](https://github.com/KaranPatel001/sandrail)**, an open-source benchmark that checks whether AI coding agents really fix bugs
 
@@ -87,7 +87,7 @@
 <td width="50%" valign="top">
 
 ### 🧑‍💼 InternFind
-> Internship recommendation platform that matches candidates to internships by education, skills, location and interests (team project with [@KaranData303](https://github.com/KaranData303)).
+> Internship recommendation platform that matches candidates to internships by education, skills, location and interests (team project with [@KaranPatel001](https://github.com/KaranPatel001)).
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/InternFind)
 [![Live](https://img.shields.io/badge/Live_Demo-2ea44f?style=flat-square&logo=render&logoColor=white)](https://internfind.onrender.com)
@@ -230,11 +230,6 @@
 ---
 
 ## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krish-2195&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krish-2195&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" height="180" />
-</div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=krish-2195&theme=tokyonight&hide_border=true" height="180" />
