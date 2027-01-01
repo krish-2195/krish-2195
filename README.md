@@ -112,11 +112,22 @@
 
 ## 🤝 Open Source Contributions
 
-> Projects I've actively contributed to as a collaborator
+> Projects I've contributed to or am building on
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+### 🧪 Sandrail *(in progress)*
+> Benchmark that checks whether AI coding agents really fix bugs. On my fork I'm adding an agent search tool, parallel runs, a command that tests the grader against known cheats, and tasks from real open-source bugs.
+
+[![My Fork](https://img.shields.io/badge/My_Fork-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/sandrail/branches)
+[![Original](https://img.shields.io/badge/Original_Repo-30363d?style=flat-square&logo=github&logoColor=white)](https://github.com/KaranPatel001/sandrail)
+
+**By:** [@KaranPatel001](https://github.com/KaranPatel001)
+
+</td>
+<td width="33%" valign="top">
 
 ### 🏢 ERP-Nexus
 > Enterprise resource planning system — built the authentication module, product, sales, purchase and manufacturing APIs, and the PostgreSQL migration.
@@ -127,7 +138,7 @@
 **By:** [@AkshayChauhan3](https://github.com/AkshayChauhan3)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### ✈️ Traveloop
 > Travel planning and itinerary management platform — contributed frontend refactoring and component loading improvements.
