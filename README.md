@@ -55,6 +55,8 @@
 <td width="50%" valign="top">
 
 ### 🎓 AI-Powered Learning System
+📅 **2026**
+
 > Personalised learning platform with an LLM tutor. The tutor uses each student's weak topics, a prerequisite graph and recent quiz results to shape its answers, and a Random Forest model classifies mastery. Includes a backup model and token usage logging.
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/AI-Powered-Personalized-Learning-Doubt-Solving-System)
@@ -65,6 +67,8 @@
 <td width="50%" valign="top">
 
 ### 🚆 SmartRail-OS
+📅 **2026**
+
 > FAR AWAY 2026 International Hackathon Finalist (Round 2) — Smart Train Occupancy & Crowd Intelligence Platform that predicts passenger load per coach and sends live WebSocket updates to a React dashboard (team project).
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/SmartRail-OS)
@@ -77,6 +81,8 @@
 <td width="50%" valign="top">
 
 ### 🤖 Personal-AI-Ecosystem
+📅 **2026**
+
 > Prototype assistant where a local LLM (Ollama) decides which agent should handle a request, with rule-based routing as a backup. The agents and voice features are simple placeholders for now.
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/Personal-Ai-Ecosystem)
@@ -87,6 +93,8 @@
 <td width="50%" valign="top">
 
 ### 🧑‍💼 InternFind
+📅 **2025**
+
 > Internship recommendation platform that matches candidates to internships by education, skills, location and interests (team project with [@KaranPatel001](https://github.com/KaranPatel001)).
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/InternFind)
@@ -100,6 +108,8 @@
 <td width="50%" valign="top">
 
 ### 💹 FinSignal-AI
+📅 **2026**
+
 > Financial news dashboard with sentiment scoring, ticker detection and strategy backtesting. Uses word-based scoring by default and sample headlines when no news API key is set.
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/finsignal-ai)
@@ -110,6 +120,8 @@
 <td width="50%" valign="top">
 
 ### 📰 Fake News Detection *(prototype)*
+📅 **2026**
+
 > Early prototype that runs a DistilBERT sentiment model on news text and flags strongly negative wording. Image and video checks are not built yet.
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/fake-news-deepfake-detection)
@@ -131,6 +143,8 @@
 <td width="33%" valign="top">
 
 ### 🧪 Sandrail *(contributing)*
+📅 **2026 – Present**
+
 > Benchmark that checks whether AI coding agents really fix bugs. I'm preparing pull requests for an agent search tool, checks that catch faked test results, parallel runs and tasks from real open-source bugs.
 
 [![My Work](https://img.shields.io/badge/My_Work-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/sandrail/branches)
@@ -142,6 +156,8 @@
 <td width="33%" valign="top">
 
 ### 🏢 ERP-Nexus
+📅 **2026**
+
 > Enterprise resource planning system — built the authentication module, product, sales, purchase and manufacturing APIs, and the PostgreSQL migration.
 
 [![Contributed](https://img.shields.io/badge/Contributor-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshayChauhan3/ERP-Nexus)
@@ -153,6 +169,8 @@
 <td width="33%" valign="top">
 
 ### ✈️ Traveloop
+📅 **2026**
+
 > Travel planning and itinerary management platform — contributed frontend refactoring and component loading improvements.
 
 [![Contributed](https://img.shields.io/badge/Contributor-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshayChauhan3/traveloop)
