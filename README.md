@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Krish%20Patel&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=AI%20Engineer%20%7C%20ML%20Enthusiast%20%7C%20CS%20Student&descSize=18&descColor=8b949e&descAlignY=60&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Krish%20Patel&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=Backend%20%26%20AI%20Developer%20%7C%20Python%20%7C%20FastAPI%20%7C%20React&descSize=18&descColor=8b949e&descAlignY=60&animation=fadeIn" />
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI+that+learns+with+you+%F0%9F%A7%A0;ML+%7C+NLP+%7C+Recommendation+Systems;Open+to+collaborate+on+AI+%26+Backend;Fourth-year+CSE+%40+Parul+University)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI+that+learns+with+you+%F0%9F%A7%A0;Python+%7C+FastAPI+%7C+React+%7C+Machine+Learning;Open+to+Backend+%26+Software+roles+from+2027;Final-year+CSE+%40+Parul+University)](https://git.io/typing-svg)
 
 </div>
 
@@ -18,15 +18,15 @@
 
 🎓 &nbsp;**4th Year B.Tech CSE** @ Parul University (graduating 2027)
 
-💼 &nbsp;**Software Engineering & AI Intern** @ [Century Mudra Tech](https://www.centurymudra.com) — building backend and AI-integration features for live client software (since Nov 2026)
+💼 &nbsp;**Software Engineering & AI Intern** @ [Century Mudra Tech](https://www.centurymudra.com) — working on a Python, SQL and React web platform for a client (since Nov 2026)
 
-🔭 &nbsp;Built an **AI-Powered Personalized Learning & Doubt-Solving System** — a Random Forest model classifies student mastery in real time (99.4% on a synthetic dataset) and a Gemini 2.5 tutor personalises every answer
+🔭 &nbsp;Built an **AI-Powered Personalized Learning & Doubt-Solving System** — a Random Forest model classifies student mastery and a Gemini 2.5 tutor personalises its answers
 
 🌱 &nbsp;Currently deepening skills in **backend engineering, LLM integration**, NLP and production-grade API design
 
-🤝 &nbsp;Looking to collaborate on **backend enhancements** in AI projects
+🎯 &nbsp;Looking for a **Software Developer or Backend Engineer** role from 2027, and open to collaborating on AI projects
 
-💬 &nbsp;Ask me about **Machine Learning · NLP · Recommendation Systems · FastAPI**
+💬 &nbsp;Ask me about **FastAPI · REST APIs · Machine Learning · React**
 
 📫 &nbsp;Reach me at **ptlkrish.19@gmail.com**
 
@@ -36,14 +36,14 @@
 
 ---
 
-## 🚀 Own Projects
+## 🚀 Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🎓 AI-Powered Learning System
-> ML-driven personalized learning platform: Random Forest mastery classification (99.4% accuracy), a context-aware Gemini 2.5 AI tutor, knowledge-graph prerequisites and adaptive quizzes.
+> ML-driven personalized learning platform: Random Forest mastery classification, a context-aware Gemini 2.5 AI tutor, knowledge-graph prerequisites and adaptive quizzes.
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/AI-Powered-Personalized-Learning-Doubt-Solving-System)
 
@@ -53,7 +53,7 @@
 <td width="50%" valign="top">
 
 ### 🚆 SmartRail-OS
-> FAR AWAY 2026 International Hackathon Finalist (Round 2) — Smart Train Occupancy & Crowd Intelligence Platform with multi-horizon ML crowd forecasting and sub-50ms WebSocket updates (team project).
+> FAR AWAY 2026 International Hackathon Finalist (Round 2) — Smart Train Occupancy & Crowd Intelligence Platform that predicts passenger load per coach and sends live WebSocket updates to a React dashboard (team project).
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/SmartRail-OS)
 
@@ -64,44 +64,45 @@
 <tr>
 <td width="50%" valign="top">
 
+### 🧑‍💼 InternFind
+> Internship recommendation platform that matches candidates to internships by education, skills, location and interests (team project with [@KaranData303](https://github.com/KaranData303)).
+
+[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/InternFind)
+[![Live](https://img.shields.io/badge/Live_Demo-2ea44f?style=flat-square&logo=render&logoColor=white)](https://internfind.onrender.com)
+
+**Stack:** `Python` `Flask` `React` `TypeScript` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
+
 ### 📰 Fake News & Deepfake Detection
 > AI-powered system to detect fake news and deepfake media using NLP and computer vision pipelines.
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/fake-news-deepfake-detection)
 
-**Stack:** `Python` `TypeScript` `NLP` `MIT License`
-
-</td>
-<td width="50%" valign="top">
-
-### 💹 FinSignal-AI
-> Bloomberg-inspired AI financial sentiment trading platform with real-time signal generation.
-
-[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/finsignal-ai)
-
-**Stack:** `TypeScript` `NLP` `FinML`
+**Stack:** `Python` `FastAPI` `Next.js` `TypeScript` `Transformers`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Personal-AI-Ecosystem
-> Privacy-first AI assistant with agents, voice, 20+ integrations, ScaleDown compression — saves 15+ hrs/week.
+### 💹 FinSignal-AI
+> Bloomberg-inspired financial news sentiment platform with trading signals and strategy backtesting.
 
-[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/Personal-Ai-Ecosystem)
+[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/finsignal-ai)
 
-**Stack:** `Python` `MIT License`
+**Stack:** `Python` `FastAPI` `Next.js` `TypeScript` `FinBERT`
 
 </td>
 <td width="50%" valign="top">
 
-### 🧑‍💼 InternFind *(Fork)*
-> AI-powered internship recommendation platform — forked and extended with additional filtering and recommendation improvements.
+### 🤖 Personal-AI-Ecosystem
+> Privacy-first AI assistant prototype with multiple agents, voice control and task management.
 
-[![Fork](https://img.shields.io/badge/Forked_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/InternFind)
+[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/Personal-Ai-Ecosystem)
 
-**Stack:** `Python` `Other`
+**Stack:** `Python` `FastAPI` `Streamlit`
 
 </td>
 </tr>
@@ -115,10 +116,10 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### 🏢 ERP-Nexus
-> Enterprise resource planning system — contributed backend modules, API integrations, and database optimizations.
+> Enterprise resource planning system — built the authentication module, product, sales, purchase and manufacturing APIs, and the PostgreSQL migration.
 
 [![Contributed](https://img.shields.io/badge/Contributor-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshayChauhan3/ERP-Nexus)
 [![View Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshayChauhan3/ERP-Nexus)
@@ -126,26 +127,15 @@
 **By:** [@AkshayChauhan3](https://github.com/AkshayChauhan3)
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### ✈️ Traveloop
-> Travel planning and itinerary management platform — contributed features, bug fixes, and improved core functionality.
+> Travel planning and itinerary management platform — contributed frontend refactoring and component loading improvements.
 
 [![Contributed](https://img.shields.io/badge/Contributor-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshayChauhan3/traveloop)
 [![View Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/AkshayChauhan3/traveloop)
 
 **By:** [@AkshayChauhan3](https://github.com/AkshayChauhan3)
-
-</td>
-<td width="33%" valign="top">
-
-### 🧑‍💼 InternFind *(Original)*
-> Contributed to the original InternFind project before forking — added recommendation logic and filtering enhancements.
-
-[![Contributed](https://img.shields.io/badge/Contributor-2ea44f?style=flat-square&logo=github&logoColor=white)](https://github.com/KaranData303/InternFind)
-[![View Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/KaranData303/InternFind)
-
-**By:** [@KaranData303](https://github.com/KaranData303)
 
 </td>
 </tr>
@@ -155,9 +145,9 @@
 
 ## 🏆 Hackathons & Achievements
 
-- 🥇 **FAR AWAY 2026 International Hackathon** — Finalist (Round 2), Team Power Rangers · Aug 2026
-- 🥇 **Odoo Hackathon 2026** — Finalist, Odoo India HQ, Gandhinagar · Sep 2026
-- 🥇 **Odoo × Parul University Hackathon 26** — Finalist · Jun 2026
+- 🏅 **FAR AWAY 2026 International Hackathon** — Finalist (Round 2), Team Power Rangers · Aug 2026
+- 🏅 **Odoo Hackathon 2026** — Finalist, Odoo India HQ, Gandhinagar · Sep 2026
+- 🏅 **Odoo × Parul University Hackathon 26** — Finalist · Jun 2026
 - 🎯 **Vadodara Hackathon 6.0** — SSIP Participant · 2025
 - 📜 AlgoUniversity Dynamic Programming Camp · CDAC FutureSkills PRIME AI Bootcamp · Edunet Green Skills & AI · Cloud Computing and AI with AWS (2025)
 
@@ -174,11 +164,15 @@
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Swift](https://img.shields.io/badge/Swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
 
 **Frameworks & Tools**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FE4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -187,6 +181,7 @@
 **ML / Data Science**
 
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=Matplotlib&logoColor=black)
@@ -194,8 +189,10 @@
 
 **Databases & Cloud**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 **DevOps & Other**
