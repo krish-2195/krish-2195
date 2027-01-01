@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Krish%20Patel&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=Backend%20%26%20AI%20Developer%20%7C%20Python%20%7C%20FastAPI%20%7C%20React&descSize=18&descColor=8b949e&descAlignY=60&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Krish%20Patel&fontSize=60&fontColor=58a6ff&fontAlignY=38&desc=AI%20%26%20Backend%20Developer%20%7C%20Python%20%7C%20FastAPI%20%7C%20LLM%20Apps&descSize=18&descColor=8b949e&descAlignY=60&animation=fadeIn" />
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI+that+learns+with+you+%F0%9F%A7%A0;Python+%7C+FastAPI+%7C+React+%7C+Machine+Learning;Open+to+Backend+%26+Software+roles+from+2027;Final-year+CSE+%40+Parul+University)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+AI+that+learns+with+you+%F0%9F%A7%A0;LLM+Apps+%7C+AI+Agents+%7C+FastAPI;Aiming+for+AI+Engineer+roles+from+2027;Final-year+CSE+%40+Parul+University)](https://git.io/typing-svg)
 
 </div>
 
@@ -22,17 +22,29 @@
 
 🔭 &nbsp;Built an **AI-Powered Personalized Learning & Doubt-Solving System** — a Random Forest model classifies student mastery and a Gemini 2.5 tutor personalises its answers
 
-🌱 &nbsp;Currently deepening skills in **backend engineering, LLM integration**, NLP and production-grade API design
+🧪 &nbsp;Contributing to **[Sandrail](https://github.com/KaranPatel001/sandrail)**, an open-source benchmark that checks whether AI coding agents really fix bugs
 
-🎯 &nbsp;Looking for a **Software Developer or Backend Engineer** role from 2027, and open to collaborating on AI projects
+🌱 &nbsp;Focusing on **LLM applications, AI agents and AI evaluation**
 
-💬 &nbsp;Ask me about **FastAPI · REST APIs · Machine Learning · React**
+🎯 &nbsp;Looking for an **AI Engineer** role from 2027, and open to Python backend roles
+
+💬 &nbsp;Ask me about **LLM integration · FastAPI · Machine Learning · Testing AI agents**
 
 📫 &nbsp;Reach me at **ptlkrish.19@gmail.com**
 
 ⚡ &nbsp;Fun fact: I find bugs faster at **midnight** than any other time 🌙
 
 <br clear="right"/>
+
+---
+
+## 💼 Experience
+
+### Software Engineering & AI Intern · Century Mudra Tech
+*Vadodara, India · Nov 2026 – Present*
+
+- Building production features for a client's web platform with **Python, SQL, React and TypeScript**
+- Working across the full stack: backend services, database migrations, user screens and tests
 
 ---
 
@@ -43,11 +55,11 @@
 <td width="50%" valign="top">
 
 ### 🎓 AI-Powered Learning System
-> ML-driven personalized learning platform: Random Forest mastery classification, a context-aware Gemini 2.5 AI tutor, knowledge-graph prerequisites and adaptive quizzes.
+> Personalised learning platform with an LLM tutor. The tutor uses each student's weak topics, a prerequisite graph and recent quiz results to shape its answers, and a Random Forest model classifies mastery. Includes a backup model and token usage logging.
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/AI-Powered-Personalized-Learning-Doubt-Solving-System)
 
-**Stack:** `Python` `FastAPI` `React` `scikit-learn` `Gemini 2.5` `PostgreSQL` `MongoDB`
+**Stack:** `Python` `FastAPI` `Google Gemini` `scikit-learn` `NetworkX` `React` `PostgreSQL` `MongoDB`
 
 </td>
 <td width="50%" valign="top">
@@ -64,6 +76,16 @@
 <tr>
 <td width="50%" valign="top">
 
+### 🤖 Personal-AI-Ecosystem
+> Prototype assistant where a local LLM (Ollama) decides which agent should handle a request, with rule-based routing as a backup. The agents and voice features are simple placeholders for now.
+
+[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/Personal-Ai-Ecosystem)
+
+**Stack:** `Python` `FastAPI` `Ollama` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🧑‍💼 InternFind
 > Internship recommendation platform that matches candidates to internships by education, skills, location and interests (team project with [@KaranData303](https://github.com/KaranData303)).
 
@@ -73,36 +95,26 @@
 **Stack:** `Python` `Flask` `React` `TypeScript` `Tailwind CSS`
 
 </td>
-<td width="50%" valign="top">
-
-### 📰 Fake News & Deepfake Detection
-> AI-powered system to detect fake news and deepfake media using NLP and computer vision pipelines.
-
-[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/fake-news-deepfake-detection)
-
-**Stack:** `Python` `FastAPI` `Next.js` `TypeScript` `Transformers`
-
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
 ### 💹 FinSignal-AI
-> Bloomberg-inspired financial news sentiment platform with trading signals and strategy backtesting.
+> Financial news dashboard with sentiment scoring, ticker detection and strategy backtesting. Uses word-based scoring by default and sample headlines when no news API key is set.
 
 [![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/finsignal-ai)
 
-**Stack:** `Python` `FastAPI` `Next.js` `TypeScript` `FinBERT`
+**Stack:** `Python` `FastAPI` `Next.js` `TypeScript`
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Personal-AI-Ecosystem
-> Privacy-first AI assistant prototype with multiple agents, voice control and task management.
+### 📰 Fake News Detection *(prototype)*
+> Early prototype that runs a DistilBERT sentiment model on news text and flags strongly negative wording. Image and video checks are not built yet.
 
-[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/Personal-Ai-Ecosystem)
+[![Repo](https://img.shields.io/badge/View_Repo-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/fake-news-deepfake-detection)
 
-**Stack:** `Python` `FastAPI` `Streamlit`
+**Stack:** `Python` `FastAPI` `Hugging Face Transformers` `Next.js` `TypeScript`
 
 </td>
 </tr>
@@ -118,10 +130,10 @@
 <tr>
 <td width="33%" valign="top">
 
-### 🧪 Sandrail *(in progress)*
-> Benchmark that checks whether AI coding agents really fix bugs. On my fork I'm adding an agent search tool, parallel runs, a command that tests the grader against known cheats, and tasks from real open-source bugs.
+### 🧪 Sandrail *(contributing)*
+> Benchmark that checks whether AI coding agents really fix bugs. I'm preparing pull requests for an agent search tool, checks that catch faked test results, parallel runs and tasks from real open-source bugs.
 
-[![My Fork](https://img.shields.io/badge/My_Fork-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/sandrail/branches)
+[![My Work](https://img.shields.io/badge/My_Work-58a6ff?style=flat-square&logo=github&logoColor=white)](https://github.com/krish-2195/sandrail/branches)
 [![Original](https://img.shields.io/badge/Original_Repo-30363d?style=flat-square&logo=github&logoColor=white)](https://github.com/KaranPatel001/sandrail)
 
 **By:** [@KaranPatel001](https://github.com/KaranPatel001)
